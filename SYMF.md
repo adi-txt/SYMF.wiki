@@ -1,0 +1,3 @@
+Swim Yellow Mechanical Fish (SYMF) In this game, you are a treasure hunter in a yellow submarine, who has recently discovered a new area underneath the crust of the earth, due to the gravity being absurdly high, you have keep on hopping underwater and dodging the obstacles 
+
+It seems that there are structures and debris left behind from a previous civilization which you must dodge in order to avoid your ship breaking down causing you to be stranded deep underwater​
