@@ -1,1 +1,1 @@
-Welcome to the SYMF wiki!
+# Welcome to the SYMF wiki!
