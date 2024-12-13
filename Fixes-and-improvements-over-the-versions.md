@@ -64,4 +64,4 @@ In the Heal class, I replaced the previous circle representation with `screen.bl
 Finally, for the pipes, I loaded two images for the top and bottom pipes (topipe1.png and bopipe1.png) and scaled them to match the game's pipe dimensions using `pygame.transform.scale`.
 This approach finally provided a more immersive experience by replacing the off putting rectangular pipes with detailed graphics.
 
-
+## CHANGED THE FILES FROM LOCAL DIR PNG TO ONLINE URL PNGS
