@@ -1,4 +1,4 @@
-**What we needed in this game was to:**
+### **What we needed in this game was to:**
 
 • Create a 2D game with a minimum of one level.
 • The playable character should have some form of attribute (health, energy, magic, strength, etc.)
