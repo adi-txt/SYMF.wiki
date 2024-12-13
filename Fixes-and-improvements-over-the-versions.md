@@ -1,4 +1,4 @@
-### **What we needed in this game was to:**
+# **What we needed in this game was to:**
 
 • Create a 2D game with a minimum of one level.
 • The playable character should have some form of attribute (health, energy, magic, strength, etc.)
@@ -7,10 +7,11 @@ level which can increase or decrease.
 • There should be some form of ‘opposition’ (e.g. enemies, time limit, reduction in energy as player
 moves around the level, etc.) that makes the objective of the game more challenging to achieve
 
-In V1 all we had was just the basic framework of the game
--A player model
--Healthbar + healing items
--Pipes
+## In Version 1:
+**all we had was just the basic framework of the game**
+- A player model
+- Healthbar + healing items
+- Pipes
 
 **In V2 we added:**
 - A scrolling background
@@ -37,7 +38,18 @@ Added
 ## **Version 4:**
 - in the V3: The game over screen simply pauses the game and waits for the player to press "SPACE" to restart. However in V4, the score resets to 0 after displaying the game over screen.
 
-- In V3 : The power-up spawning was controlled by a probabilistic condition (if len(powerups) < 1 and random.random() < 100) without a time-based interval however now it introduces last_powerup_spawn to make sure power-ups are spawned at timed intervals using pygame.time.get_ticks().
- - Added more notes to help communicate the changes or point out important features with other team members.
+- In V3 : The power-up spawning was controlled by a probabilistic condition `(if len(powerups) < 1` and `random.random() < 100)` without a time-based interval however now it introduces `last_powerup_spawn` to make sure power-ups are spawned at timed intervals using `pygame.time.get_ticks()`.
+ - Added more notes "#" to help communicate the changes or point out important features with other team members.
+
+## **Version 5**
+
+- In V4 it used a 900x720 pixels and in V5 it has a larger screen width of 1080x720 pixels since we thought the previous dimensions weren't big enough and since the background image was also 1080x720 and endless scrolling, we wouldn't need to worry about extra unnecessary coding in order to make the background compatible with the aspect ratio of the game.
+
+- The gravity was set at 0.5 and the flap strength at -10, implying stronger gravity and a higher jump however it meant that it would be more difficult to avoid the pipes hence we slightly reduced it to 0.4, with a flap strength of -7, making jumps softer and navigation through the pipes easier.
+
+- We finally added a player sprite, a start screen and an ending screen that now gave the option to exit the game instead of only restarting the game.
+In conclusion we now had incorporates additional images, a larger play area, and a more structured user interactions, offering a visually richer and more immersive gameplay experience.
+
+## Version 6 **Final Version**
 
 
