@@ -55,4 +55,13 @@ In conclusion we now had incorporates additional images, a larger play area, and
 
 ## Version 6 **Final Version**
 
+In this version we finally added
+- images for the health item, pipes and also power ups. I used the `pygame.image.load` function to load the respective image files from their file paths
+
+ 
+In the Heal class, I replaced the previous circle representation with `screen.blit`, using the `HEAL_IMAGE` to render the health image centered on its position. Similarly, for the power-up, I loaded an image (shield2.png) and assigned it to the PowerUp class as self.image. 
+
+Finally, for the pipes, I loaded two images for the top and bottom pipes (topipe1.png and bopipe1.png) and scaled them to match the game's pipe dimensions using `pygame.transform.scale`.
+This approach finally provided a more immersive experience by replacing the off putting rectangular pipes with detailed graphics.
+
 
