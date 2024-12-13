@@ -26,11 +26,18 @@ Problems
 - The pipes don't regenerate after passing through unless player comes into collision with them
 - No collision detection added for when the player touches the border of the screen causing the player to fall endlessly
 
-**For V3:**
+## **For Version 3:**
 Fixed
 - Collision with the edge of the screen causes the game to end
 - Made pipes spawn normally and now will keep spawning when player passes through 
 
 Added
 - End screen that allows player to restart the game
+
+## **Version 4:**
+- in the V3: The game over screen simply pauses the game and waits for the player to press "SPACE" to restart. However in V4, the score resets to 0 after displaying the game over screen.
+
+- In V3 : The power-up spawning was controlled by a probabilistic condition (if len(powerups) < 1 and random.random() < 100) without a time-based interval however now it introduces last_powerup_spawn to make sure power-ups are spawned at timed intervals using pygame.time.get_ticks().
+ - Added more notes to help communicate the changes or point out important features with other team members.
+
 
