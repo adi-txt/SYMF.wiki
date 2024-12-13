@@ -1,9 +1,12 @@
 # **What we needed in this game was to:**
 
 • Create a 2D game with a minimum of one level.
+
 • The playable character should have some form of attribute (health, energy, magic, strength, etc.)
 level which can increase or decrease.
+
 • The playable character should be able to collect and store items and then use items.
+
 • There should be some form of ‘opposition’ (e.g. enemies, time limit, reduction in energy as player
 moves around the level, etc.) that makes the objective of the game more challenging to achieve
 
