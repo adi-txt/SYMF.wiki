@@ -13,7 +13,7 @@ moves around the level, etc.) that makes the objective of the game more challeng
 - Healthbar + healing items
 - Pipes
 
-**In V2 we added:**
+## **In V2 we added:**
 - A scrolling background
 - Coins to implement a score system into the game
 - Made the healing entity appear more frequently
